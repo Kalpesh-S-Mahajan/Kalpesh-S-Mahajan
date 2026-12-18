@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Kalpesh 👋
 
-<!--
-**Kalpesh-S-Mahajan/Kalpesh-S-Mahajan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer who likes building full-stack apps and exploring ML and computer vision.
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- [Movie-Searching-app](https://github.com/Kalpesh-S-Mahajan/Movie-Searching-app): search and explore movies using a real-time API
+- [Employee Management System](https://github.com/Kalpesh-S-Mahajan/EmployeemanagementSystem): add this once your push works
+
+## 📊 GitHub Stats
+![Kalpesh's stats](https://github-readme-stats.vercel.app/api?username=Kalpesh-S-Mahajan&show_icons=true&theme=dark)
+
+## 📫 Connect
+[LinkedIn](https://www.linkedin.com/in/kalpesh-mahajan-28753026a) · [Portfolio](https://kalpesh-portfolio-w9j3.vercel.app/)
