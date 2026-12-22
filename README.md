@@ -1,98 +1,151 @@
-<h1 align="center">Hi, I'm Kalpesh Mahajan 👋</h1>
-
 <p align="center">
-  <b>Full Stack Developer (.NET · React) | Python · Computer Vision · Deep Learning</b><br/>
-  Building scalable government-grade web platforms by day, colorizing satellite images with CNNs by night.
+  <img width="100%" alt="Kalpesh Mahajan, Full Stack Developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=220&section=header&text=Kalpesh%20Mahajan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20.NET%20%C2%B7%20React%20%7C%20Computer%20Vision&descSize=18&descAlignY=58&animation=fadeIn" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kalpesh-mahajan-28753026a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white"/></a>
-  <a href="https://kalpesh-portfolio-w9j3.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white"/></a>
-  <a href="mailto:kalpeshmahajan325@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white"/></a>
+  <img alt="Highlights" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&lines=Building+government-grade+web+platforms;700%2B+REST+API+endpoints+delivered;Best+Paper+Award+%40+CIGAI+2025;Open+to+.NET%2C+Full+Stack+and+Backend+roles" />
 </p>
 
----
+<p align="center">
+  <a href="https://kalpesh-portfolio-w9j3.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/kalpesh-mahajan-28753026a"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge"/></a>
+  <a href="mailto:kalpeshmahajan325@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
+
+<br/>
 
 ## 👨‍💻 About Me
 
-- 💼 Associate Software Engineer at **MSBSVET**, working on the live **DVET Maharashtra** vocational education and training portal
-- 🔌 Delivered **700+ REST API endpoints** and **200+ React components** covering institute approval, admissions, examinations and fee payments
-- 🔐 Experienced with **JWT auth, OTP verification, RBAC and Razorpay** payment integration
-- 🏆 **Best Paper Award** at CIGAI 2025 for *SAR Image Colorization using Deep Learning*
-- 🎓 B.Tech in Data Science, R.C. Patel Institute of Technology, Shirpur (2026)
-- 🥇 Smart India Hackathon 2024 national-level participant
+I build scalable government-grade web platforms by day and colorize satellite images with CNNs by night.
+
+- 💼 **Associate Software Engineer** at **MSBSVET**, working on the live **DVET Maharashtra** vocational education and training portal
+- 🔐 Experienced with **JWT auth, OTP verification, RBAC** and **Razorpay** payment integration
+- 🎓 **B.Tech in Data Science**, R.C. Patel Institute of Technology, Shirpur (2026)
 - 🎯 Open to **.NET Developer, Full Stack and Backend** roles
 
----
+<br/>
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><h2>700+</h2>REST API<br/>endpoints</td>
+    <td align="center" width="25%"><h2>200+</h2>React<br/>components</td>
+    <td align="center" width="25%"><h2>🏆</h2>Best Paper<br/>CIGAI 2025</td>
+    <td align="center" width="25%"><h2>🥇</h2>SIH 2024<br/>National level</td>
+  </tr>
+</table>
+
+<br/>
 
 ## 🛠 Tech Stack
 
-**Backend**
+<table align="center">
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img alt="C#, .NET, Node.js, Express, Spring" src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,express,spring" /></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img alt="React, JavaScript, Bootstrap, HTML, CSS" src="https://skillicons.dev/icons?i=react,js,bootstrap,html,css" /></td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td>
+      <img alt="MySQL, MongoDB, SQLite" src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" /><br/>
+      <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>AI / ML</b></td>
+    <td>
+      <img alt="Python, TensorFlow, OpenCV, Flask" src="https://skillicons.dev/icons?i=py,tensorflow,opencv,flask" /><br/>
+      <img alt="Keras" src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td><img alt="Git, GitHub, Postman, Visual Studio" src="https://skillicons.dev/icons?i=git,github,postman,visualstudio" /></td>
+  </tr>
+</table>
 
-![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/ASP.NET%20Core-512BD4?logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring%20MVC-6DB33F?logo=spring&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-
-**Databases**
-
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-
-**AI / ML**
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?logo=visualstudio&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-| Project | What it does | Tech |
-|---|---|---|
-| 🛰 **SAR Image Colorization** | CNN that colorizes grayscale SAR satellite images in LAB color space. **Best Paper, CIGAI 2025** | Python, TensorFlow, Keras, OpenCV |
-| 🚗 **RideNex** | Full-stack ride-sharing app with real-time tracking, booking flows, payments and Google Maps navigation | React, Node.js, Express, MongoDB |
-| 🔥 **FlameGuard** | Real-time fire detection from live video using a custom Haar Cascade, with automated audio alerts | Python, OpenCV, NumPy |
-| 🎨 **LynxLuminate Studio** | Web app for OpenCV image transformations and format conversion, with user auth | Flask, OpenCV, SQLite, Bootstrap |
-| 🐾 **RescueNet** | Animal rescue case reporting and tracking, with volunteer assignment and admin dashboards | Spring MVC, Hibernate, MySQL |
-| 🌾 **Crop Disease Prediction** | ML-powered crop disease detection and farmer advisory, built for Smart India Hackathon 2024 | MERN, Machine Learning |
-| 🎬 **Movie Searching App** | Search and explore movies using a real-time API | React, REST API |
-
-> 📌 Check my pinned repositories for source code and demos.
-
----
+<br/>
 
 ## 💼 Experience
 
-**Associate Software Engineer, MSBSVET** · Jan 2026 – Present
-Developing and maintaining a live government vocational-training portal. Migrating legacy ASPX pages to React with .NET APIs, building multi-step approval workflows, and integrating Razorpay payments, OTP verification and report/Excel downloads.
+### Associate Software Engineer · MSBSVET
+`Jan 2026 – Present`
 
-**MERN Full Stack Trainee, ETHNUS (Infosys Foundation)** · Jul – Nov 2025
-**Full Stack Development Intern, R3Sys** · Jun – Jul 2025
+- Developing and maintaining a live government vocational-training portal
+- Migrating legacy ASPX pages to React with .NET APIs
+- Building multi-step approval workflows covering institute approval, admissions, examinations and fee payments
+- Integrating Razorpay payments, OTP verification and report/Excel downloads
 
----
-## 🐍 Contribution Snake
+### MERN Full Stack Trainee · ETHNUS (Infosys Foundation)
+`Jul 2025 – Nov 2025`
+
+### Full Stack Development Intern · R3Sys
+`Jun 2025 – Jul 2025`
+
+<br/>
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛰 SAR Image Colorization</h3>
+      <p>CNN that colorizes grayscale SAR satellite images in LAB color space.<br/><b>🏆 Best Paper, CIGAI 2025</b></p>
+      <code>Python</code> <code>TensorFlow</code> <code>Keras</code> <code>OpenCV</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚗 RideNex</h3>
+      <p>Full-stack ride-sharing app with real-time tracking, booking flows, payments and Google Maps navigation.</p>
+      <code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔥 FlameGuard</h3>
+      <p>Real-time fire detection from live video using a custom Haar Cascade, with automated audio alerts.</p>
+      <code>Python</code> <code>OpenCV</code> <code>NumPy</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎨 LynxLuminate Studio</h3>
+      <p>Web app for OpenCV image transformations and format conversion, with user authentication.</p>
+      <code>Flask</code> <code>OpenCV</code> <code>SQLite</code> <code>Bootstrap</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐾 RescueNet</h3>
+      <p>Animal rescue case reporting and tracking, with volunteer assignment and admin dashboards.</p>
+      <code>Spring MVC</code> <code>Hibernate</code> <code>MySQL</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌾 Crop Disease Prediction</h3>
+      <p>ML-powered crop disease detection and farmer advisory, built for Smart India Hackathon 2024.</p>
+      <code>MERN</code> <code>Machine Learning</code>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><b>More projects</b></summary>
+  <br/>
+
+**🎬 Movie Searching App**: search and explore movies using a real-time API. `React` `REST API`
+
+</details>
+
+> 📌 Check my pinned repositories for source code and demos.
+
+<br/>
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Kalpesh-S-Mahajan&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kalpesh-S-Mahajan&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kalpesh-S-Mahajan/Kalpesh-S-Mahajan/output/github-contribution-grid-snake-dark.svg" />
@@ -100,18 +153,17 @@ Developing and maintaining a live government vocational-training portal. Migrati
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Kalpesh-S-Mahajan/Kalpesh-S-Mahajan/output/github-contribution-grid-snake.svg" />
 </picture>
 
----
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Kalpesh-S-Mahajan&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kalpesh-S-Mahajan&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
+<br/>
 
 ## 📫 Let's Connect
 
-I'm always up for talking about .NET, full stack development, or computer vision. Reach me on [LinkedIn](https://www.linkedin.com/in/kalpesh-mahajan-28753026a) or at **kalpeshmahajan325@gmail.com**.
+<p align="center">
+  I'm always up for talking about .NET, full stack development or computer vision.<br/>
+  Reach me on <a href="https://www.linkedin.com/in/kalpesh-mahajan-28753026a">LinkedIn</a> or at <b>kalpeshmahajan325@gmail.com</b>.
+</p>
 
 <p align="center">⭐ If you like my work, consider starring a repo!</p>
+
+<p align="center">
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=110&section=footer" />
+</p>
